@@ -2,6 +2,18 @@
 
 Todas as mudanças relevantes do projeto. Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/). O site tem versão, mostrada no rodapé das duas páginas. Regra: a primeira parte muda numa reestruturação grande; a segunda, em recurso novo ou revisão de conteúdo; a terceira, em correção pontual. A 1.0.0 reúne tudo o que foi feito antes de a numeração existir.
 
+## 1.11.0 · 2026-12-22 · CBS de 10,5%, adiamento para março e Resolução CGSN 196
+
+### Alterado
+- CBS de 2027: o Senado fixou a alíquota de referência em 10,5% (Resolução do Senado 61/2026, publicada em 11/12/2026, art. 1º), abaixo dos 11,3% do TCU. Texto, lista de componentes e campo do simulador passam de 11,3% para 10,5%; a soma com o IBS (projeção de 18,7%) vai de cerca de 30% para cerca de 29%, o que ainda equivale a cerca de 23% do preço na etiqueta. A alíquota-padrão de 10,4% citada na imprensa não está no texto da resolução e não foi afirmada.
+- Adiamento: acordo homologado de forma provisória pelo STF em 21/12/2026 (Agência Brasil; nota da Fazenda de 19/12) leva a cobrança efetiva de CBS, IBS e Imposto Seletivo para 1º/03/2027; janeiro e fevereiro viram teste e PIS, Cofins e IPI valem até 28/02. O site diz que a decisão é provisória e que o plenário ainda vai julgar. A data de 2 de fevereiro da MP deixou de ser afirmada como data de cobrança; a condição de a MP virar lei até 31/12/2026 continua. Não foi possível ler a tramitação da MP no Congresso (página fora do ar): o texto diz só que a conferência de 22/12 não achou notícia de conversão em lei.
+- Simples: janela de desistência marcada como encerrada em 20/12/2026 (a data inicial de 3/11 saiu por não constar nas fontes lidas).
+
+### Adicionado
+- Resumo da Resolução CGSN 196/2026 (de 16/11, DOU de 24/11) na aba do Simples: valores não recebidos até 31/12/2026 entram na apuração de dezembro para quem usava regime de caixa; crédito do cliente limitado ao valor devido pelo fornecedor do Simples; Defis de 2026 até 31/03/2027. Só os arts. 1º a 3º e os Anexos I a III foram lidos no texto; o site diz isso.
+- Seis fontes novas no rodapé (Agência Brasil, nota da Fazenda, Câmara, Secom, Receita).
+- `AGENTS.md`: regras da alíquota de CBS e do adiamento atualizadas.
+
 ## 1.10.2 · 2026-11-06 · data de conferência no topo
 
 ### Adicionado
